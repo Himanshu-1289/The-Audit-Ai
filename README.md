@@ -26,6 +26,8 @@ The final evaluation dataset is `A/flores_plus_dev_4lang.csv`.
 | `C/memo.md` | Part C: recommendation memo |
 | `Notebook.md` | Experiment history, findings and conclusions |
 | `AI_USAGE.md` | Disclosure of AI assistance |
+<img width="265" height="220" alt="{6ADAFCE1-40A1-4A34-9F18-824F677AC108}" src="https://github.com/user-attachments/assets/db62562b-17a7-4141-b0fa-432dbd52d70e" />
+
 
 ## 3. Main Results
 
