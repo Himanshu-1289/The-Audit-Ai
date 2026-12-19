@@ -86,14 +86,4 @@ Open the repository in VS Code.
 
 The Part A notebook uses the included FLORES+ CSV. The Part B notebook uses the benchmark files supplied with the assignment starter kit; make sure those files are available at the paths referenced in the notebook.
 
-## 5. Limitations
 
-- FLORES+ contains curated written text, not everyday conversational language.
-- Only four languages were included in the tokenizer comparison.
-- Tokenizer efficiency does not automatically guarantee better model quality or lower serving cost.
-- GPU capacity estimates are approximate and depend on runtime memory allocation.
-- Native-speaker validation for the conversational recommendation is limited to Hindi and Kannada.
-
-## 6. Reproducibility
-
-The notebooks contain the experiments, calculations and outputs used for the reported results. `Notebook.md` records the experiment history, and `AI_USAGE.md` documents AI assistance and verification.
